@@ -1,0 +1,27 @@
+{
+    "best_model": "Ridge Regression",
+    "best_parameters": {
+        "model__alpha": 1
+    },
+    "test_metrics": {
+        "R2": 0.4462,
+        "RMSE": 54.1652,
+        "MAE": 43.1341
+    },
+    "baseline_rmse": 73.2225,
+    "features_used": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "tc",
+        "ldl",
+        "hdl",
+        "tch",
+        "ltg",
+        "glu",
+        "ldl_hdl_ratio",
+        "bmi_x_bp",
+        "is_obese"
+    ]
+}
